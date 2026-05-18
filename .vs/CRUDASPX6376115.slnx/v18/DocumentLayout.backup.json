@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\CRUDASPX6376115\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F27AEAC-8738-4CDC-A18E-D36283FAF2EC}|CRUDASPX6376115\\CRUDASPX6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\crudaspx6376115\\crudaspx6376115\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F27AEAC-8738-4CDC-A18E-D36283FAF2EC}|CRUDASPX6376115\\CRUDASPX6376115.csproj|solutionrelative:crudaspx6376115\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F27AEAC-8738-4CDC-A18E-D36283FAF2EC}|CRUDASPX6376115\\CRUDASPX6376115.csproj|C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\CRUDASPX6376115\\crudaspx6376115\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{8F27AEAC-8738-4CDC-A18E-D36283FAF2EC}|CRUDASPX6376115\\CRUDASPX6376115.csproj|solutionrelative:crudaspx6376115\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\CRUDASPX6376115\\CRUDASPX6376115\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "CRUDASPX6376115\\WebForm1.aspx.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\CRUDASPX6376115\\CRUDASPX6376115\\WebForm1.aspx.cs",
+              "RelativeToolTip": "CRUDASPX6376115\\WebForm1.aspx.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAcwFMAAADDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T22:19:38.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\CRUDASPX6376115\\CRUDASPX6376115\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "CRUDASPX6376115\\WebForm1.aspx",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\CRUDASPX6376115\\CRUDASPX6376115\\WebForm1.aspx",
+              "RelativeToolTip": "CRUDASPX6376115\\WebForm1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-16T21:32:06.054Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
